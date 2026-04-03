@@ -1,0 +1,20 @@
+﻿{
+  "articles": [
+    {
+      "id": 1,
+      "title": "First article",
+      "description": "Some text",
+      "image": null,
+      "author": "Alex",
+      "date": "2026-01-01"
+    },
+    {
+      "id": 2,
+      "title": "Second article",
+      "description": "Another text",
+      "image": null,
+      "author": "Alice",
+      "date": "2026-02-01"
+    }
+  ]
+}
